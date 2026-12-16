@@ -1,0 +1,125 @@
+                                                   The Jenner System            09:34 Wednesday, December 16, 2026     1
+
+
+                                                  The ANOVA Procedure
+                                                Class Level Information   
+
+                                              Class       Levels  Values  
+                                              --------  --------  --------
+                                              mix              4  1 2 3 4 
+
+                                         Number of Observations Read        16
+                                         Number of Observations Used        16
+
+                                              Dependent Variable: strength
+
+                    Source                  DF  Sum of Squares     Mean Square    F Value     Pr > F
+                    --------------------------------------------------------------------------------
+                    mix                      3     489740.1875     163246.7292      12.73     0.0005
+                    Error                   12     153908.2500      12825.6875
+                    Corrected Total         15     643648.4375
+
+                                 R-Square: 0.7609  Root MSE: 113.2506  Mean: 2931.8125
+
+
+                                   Tukey's Studentized Range (HSD) Test for strength
+
+                              Alpha                                          0.05
+                              Error Degrees of Freedom                       12
+                              Error Mean Square                              12825.687500
+                              Critical Value of Studentized Range            4.19866
+                              Minimum Significant Difference                 237.7503
+
+                              Means with the same letter are not significantly different.
+
+                                        Tukey Grouping         Mean      N  mix
+
+                                                A    3156.2500      4  2
+                                                A
+                                                A    2971.0000      4  1
+                                                A
+                                                A    2933.7500      4  3
+                                                B    2666.2500      4  4
+
+
+
+                                                   The Jenner System            09:34 Wednesday, December 16, 2026     2
+
+
+                                                  The ANOVA Procedure
+                                                Class Level Information   
+
+                                              Class       Levels  Values  
+                                              --------  --------  --------
+                                              mix              4  1 2 3 4 
+
+                                         Number of Observations Read        16
+                                         Number of Observations Used        16
+
+                                              Dependent Variable: strength
+
+                    Source                  DF  Sum of Squares     Mean Square    F Value     Pr > F
+                    --------------------------------------------------------------------------------
+                    mix                      3     489740.1875     163246.7292      12.73     0.0005
+                    Error                   12     153908.2500      12825.6875
+                    Corrected Total         15     643648.4375
+
+                                 R-Square: 0.7609  Root MSE: 113.2506  Mean: 2931.8125
+
+
+                                   Tukey's Studentized Range (HSD) Test for strength
+
+                              Alpha                                          0.05
+                              Error Degrees of Freedom                       12
+                              Error Mean Square                              12825.687500
+                              Critical Value of Studentized Range            4.19866
+                              Minimum Significant Difference                 237.7503
+
+                            Comparisons significant at the 0.05 level are indicated by ***.
+
+                                                  Difference
+                                     mix             Between     Simultaneous 95%
+                                     Comparison        Means     Confidence Limits
+
+                                 2 - 1          185.2500     -52.5003     423.0003
+                                 2 - 3          222.5000     -15.2503     460.2503
+                                 2 - 4          490.0000     252.2497     727.7503  ***
+                                 1 - 2         -185.2500    -423.0003      52.5003
+                                 1 - 3           37.2500    -200.5003     275.0003
+                                 1 - 4          304.7500      66.9997     542.5003  ***
+                                 3 - 2         -222.5000    -460.2503      15.2503
+                                 3 - 1          -37.2500    -275.0003     200.5003
+                                 3 - 4          267.5000      29.7497     505.2503  ***
+                                 4 - 2         -490.0000    -727.7503    -252.2497  ***
+                                 4 - 1         -304.7500    -542.5003     -66.9997  ***
+                                 4 - 3         -267.5000    -505.2503     -29.7497  ***
+
+
+                                               t Tests (LSD) for strength
+
+                              Alpha                                          0.05
+                              Error Degrees of Freedom                       12
+                              Error Mean Square                              12825.687500
+                              Critical Value of t                            2.17881
+                              Least Significant Difference                   174.4798
+
+                            Comparisons significant at the 0.05 level are indicated by ***.
+
+                                                  Difference
+                                     mix             Between            95%
+                                     Comparison        Means     Confidence Limits
+
+                                 2 - 1          185.2500      10.7702     359.7298  ***
+                                 2 - 3          222.5000      48.0202     396.9798  ***
+                                 2 - 4          490.0000     315.5202     664.4798  ***
+                                 1 - 2         -185.2500    -359.7298     -10.7702  ***
+                                 1 - 3           37.2500    -137.2298     211.7298
+                                 1 - 4          304.7500     130.2702     479.2298  ***
+                                 3 - 2         -222.5000    -396.9798     -48.0202  ***
+                                 3 - 1          -37.2500    -211.7298     137.2298
+                                 3 - 4          267.5000      93.0202     441.9798  ***
+                                 4 - 2         -490.0000    -664.4798    -315.5202  ***
+                                 4 - 1         -304.7500    -479.2298    -130.2702  ***
+                                 4 - 3         -267.5000    -441.9798     -93.0202  ***
+
+

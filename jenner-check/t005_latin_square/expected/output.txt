@@ -1,0 +1,74 @@
+                                                   The Jenner System            09:34 Wednesday, December 16, 2026     1
+
+                                                   The GLM Procedure
+                                                Class Level Information    
+
+                                            Class         Levels  Values   
+                                            ----------  --------  ---------
+                                            batch              5  1 2 3 4 5
+                                            day                5  1 2 3 4 5
+                                            ingredient         5  A B C D E
+
+                                         Number of Observations Read        25
+                                         Number of Observations Used        25
+
+
+                                                   The Jenner System            09:34 Wednesday, December 16, 2026     2
+
+                                                   The GLM Procedure
+                                               Dependent Variable: time                        
+
+                                                        Sum of                                 
+                        Source                 DF      Squares  Mean Square   F Value    Pr > F
+                        ---------------  --------  -----------  -----------  --------  --------
+                        Model                  12  169.1200000   14.0933333      4.51    0.0072
+                        Error                  12   37.5200000    3.1266667                    
+                        Corrected Total        24  206.6400000                                 
+
+                                        R-Square  Coeff Var  Root MSE  time Mean
+                                        --------  ---------  --------  ---------
+                                        0.818428   30.07208  1.768238   5.880000
+
+                           Source            DF    Type I SS  Mean Square   F Value    Pr > F
+                           ----------  --------  -----------  -----------  --------  --------
+                           batch              4   15.4400000    3.8600000      1.23    0.3476
+                           day                4   12.2400000    3.0600000      0.98    0.4550
+                           ingredient         4  141.4400000   35.3600000     11.31    0.0005
+
+                           Source            DF  Type III SS  Mean Square   F Value    Pr > F
+                           ----------  --------  -----------  -----------  --------  --------
+                           batch              4   15.4400000    3.8600000      1.23    0.3476
+                           day                4   12.2400000    3.0600000      0.98    0.4550
+                           ingredient         4  141.4400000   35.3600000     11.31    0.0005
+
+                                       Source      Type III Expected Mean Square 
+                                       ----------  ------------------------------
+                                       batch       Var(Error) + 5 Var(batch)     
+                                       day         Var(Error) + Q(day)           
+                                       ingredient  Var(Error) + 5 Var(ingredient)
+
+
+                                                   The Jenner System            09:34 Wednesday, December 16, 2026     3
+
+                                Variance Components Estimation Procedure
+                                      Class Level Information
+                                Class    Levels    Values
+                                batch         5    1 2 3 4 5
+                                day           5    1 2 3 4 5
+                                ingredient     5    A B C D E
+                                Number of Observations Read    25
+                                Number of Observations Used    25
+                                    Dependent Variable:  time
+                                    Type 1 Analysis of Variance
+                 Source           DF    Sum of Squares    Mean Square    Expected Mean Square
+                 day               4         12.240000       3.060000    Var(Error) + Q(day)
+                 batch             4         15.440000       3.860000    Var(Error) + 5 Var(batch)
+                 ingredient        4        141.440000      35.360000    Var(Error) + 5 Var(ingredient)
+                 Error            12         37.520000       3.126667    Var(Error)
+                 Corrected Total  24        206.640000
+                                      Type 1 Estimates
+                                Variance Component    Estimate
+                                Var(batch)                 0.14667
+                                Var(ingredient)            6.44667
+                                Var(Error)                 3.12667
+

@@ -1,0 +1,224 @@
+                                                   The Jenner System            09:34 Wednesday, December 16, 2026     1
+
+                                                   The GLM Procedure
+                                                Class Level Information   
+
+                                              Class       Levels  Values  
+                                              --------  --------  --------
+                                              glass            3  1 2 3   
+                                              temp             3  1 2 3   
+
+                                         Number of Observations Read        27
+                                         Number of Observations Used        27
+
+
+                                                   The Jenner System            09:34 Wednesday, December 16, 2026     2
+
+                                                   The GLM Procedure
+                                              Dependent Variable: output                       
+
+                                                        Sum of                                 
+                        Source                 DF      Squares  Mean Square   F Value    Pr > F
+                        ---------------  --------  -----------  -----------  --------  --------
+                        Model                   8  2411750.741   301468.843    824.77    <.0001
+                        Error                  18     6579.333      365.519                    
+                        Corrected Total        26  2418330.074                                 
+
+                                       R-Square  Coeff Var  Root MSE  output Mean
+                                       --------  ---------  --------  -----------
+                                       0.997279   2.033486  19.11854     940.1852
+
+                           Source            DF    Type I SS  Mean Square   F Value    Pr > F
+                           ----------  --------  -----------  -----------  --------  --------
+                           glass              2   150864.519    75432.259    206.37    <.0001
+                           temp               2  1970334.519   985167.259   2695.26    <.0001
+                           glass*temp         4   290551.704    72637.926    198.73    <.0001
+
+                           Source            DF  Type III SS  Mean Square   F Value    Pr > F
+                           ----------  --------  -----------  -----------  --------  --------
+                           glass              2   150864.519    75432.259    206.37    <.0001
+                           temp               2  1970334.519   985167.259   2695.26    <.0001
+                           glass*temp         4   290551.704    72637.926    198.73    <.0001
+
+
+                                                   The Jenner System            09:34 Wednesday, December 16, 2026     3
+
+                                                   The GLM Procedure
+                                                Class Level Information   
+
+                                              Class       Levels  Values  
+                                              --------  --------  --------
+                                              pressure         4  1 2 3 4 
+                                              temp             3  1 2 3   
+
+                                         Number of Observations Read        12
+                                         Number of Observations Used        12
+
+
+                                                   The Jenner System            09:34 Wednesday, December 16, 2026     4
+
+                                                   The GLM Procedure
+                                              Dependent Variable: strength                     
+
+                                                        Sum of                                 
+                         Source                 DF     Squares  Mean Square   F Value    Pr > F
+                         ---------------  --------  ----------  -----------  --------  --------
+                         Model                   5  5.23834167   1.04766833      2.92    0.1124
+                         Error                   6  2.15388333   0.35898056                    
+                         Corrected Total        11  7.39222500                                 
+
+                                      R-Square  Coeff Var  Root MSE  strength Mean
+                                      --------  ---------  --------  -------------
+                                      0.708629   6.096666  0.599150       9.827500
+
+                            Source          DF   Type I SS  Mean Square   F Value    Pr > F
+                            --------  --------  ----------  -----------  --------  --------
+                            pressure         3  0.58069167   0.19356389      0.54    0.6727
+                            temp             2  4.65765000   2.32882500      6.49    0.0316
+
+                            Source          DF  Type III SS  Mean Square   F Value    Pr > F
+                            --------  --------  -----------  -----------  --------  --------
+                            pressure         3   0.58069167   0.19356389      0.54    0.6727
+                            temp             2   4.65765000   2.32882500      6.49    0.0316
+
+
+                                                   The Jenner System            09:34 Wednesday, December 16, 2026     5
+
+                                                   The GLM Procedure
+                                                Class Level Information   
+
+                                              Class       Levels  Values  
+                                              --------  --------  --------
+                                              pressure         4  1 2 3 4 
+                                              temp             3  1 2 3   
+
+                                         Number of Observations Read        12
+                                         Number of Observations Used        12
+
+
+                                                   The Jenner System            09:34 Wednesday, December 16, 2026     6
+
+                                                   The GLM Procedure
+                                              Dependent Variable: strength                     
+
+                                                        Sum of                                 
+                         Source                 DF     Squares  Mean Square   F Value    Pr > F
+                         ---------------  --------  ----------  -----------  --------  --------
+                         Model                   6  5.72781463   0.95463577      2.87    0.1338
+                         Error                   5  1.66441037   0.33288207                    
+                         Corrected Total        11  7.39222500                                 
+
+                                      R-Square  Coeff Var  Root MSE  strength Mean
+                                      --------  ---------  --------  -------------
+                                      0.774843   5.870866  0.576959       9.827500
+
+                            Source          DF   Type I SS  Mean Square   F Value    Pr > F
+                            --------  --------  ----------  -----------  --------  --------
+                            pressure         3  0.58069167   0.19356389      0.58    0.6524
+                            temp             2  4.65765000   2.32882500      7.00    0.0356
+                            nonadd           1  0.48947296   0.48947296      1.47    0.2794
+
+                            Source          DF  Type III SS  Mean Square   F Value    Pr > F
+                            --------  --------  -----------  -----------  --------  --------
+                            pressure         3   0.55757954   0.18585985      0.56    0.6651
+                            temp             2   0.55761607   0.27880803      0.84    0.4856
+                            nonadd           1   0.48947296   0.48947296      1.47    0.2794
+
+
+                                                   The Jenner System            09:34 Wednesday, December 16, 2026     7
+
+                                                   The GLM Procedure
+                                                Class Level Information   
+
+                                              Class       Levels  Values  
+                                              --------  --------  --------
+                                              time             3  1 2 3   
+                                              op               3  1 2 3   
+                                              temp             2  1 2     
+
+                                         Number of Observations Read        54
+                                         Number of Observations Used        54
+
+
+                                                   The Jenner System            09:34 Wednesday, December 16, 2026     8
+
+                                                   The GLM Procedure
+                                              Dependent Variable: output                       
+
+                                                        Sum of                                 
+                        Source                 DF      Squares  Mean Square   F Value    Pr > F
+                        ---------------  --------  -----------  -----------  --------  --------
+                        Model                  17  1239.333333    72.901961     22.24    <.0001
+                        Error                  36   118.000000     3.277778                    
+                        Corrected Total        53  1357.333333                                 
+
+                                       R-Square  Coeff Var  Root MSE  output Mean
+                                       --------  ---------  --------  -----------
+                                       0.913065   5.737384  1.810463     31.55556
+
+                          Source              DF    Type I SS  Mean Square   F Value    Pr > F
+                          ------------  --------  -----------  -----------  --------  --------
+                          time                 2  436.0000000  218.0000000     66.51    <.0001
+                          op                   2  261.3333333  130.6666667     39.86    <.0001
+                          temp                 1   50.0740741   50.0740741     15.28    0.0004
+                          time*op              4  355.6666667   88.9166667     27.13    <.0001
+                          time*temp            2   78.8148148   39.4074074     12.02    0.0001
+                          op*temp              2   11.2592593    5.6296296      1.72    0.1939
+                          time*op*temp         4   46.1851852   11.5462963      3.52    0.0159
+
+                          Source              DF  Type III SS  Mean Square   F Value    Pr > F
+                          ------------  --------  -----------  -----------  --------  --------
+                          time                 2  436.0000000  218.0000000     66.51    <.0001
+                          op                   2  261.3333333  130.6666667     39.86    <.0001
+                          temp                 1   50.0740741   50.0740741     15.28    0.0004
+                          time*op              4  355.6666667   88.9166667     27.13    <.0001
+                          time*temp            2   78.8148148   39.4074074     12.02    0.0001
+                          op*temp              2   11.2592593    5.6296296      1.72    0.1939
+                          time*op*temp         4   46.1851852   11.5462963      3.52    0.0159
+
+
+                                                   The Jenner System            09:34 Wednesday, December 16, 2026     9
+
+                                                   The GLM Procedure
+                                                Class Level Information   
+
+                                              Class       Levels  Values  
+                                              --------  --------  --------
+                                              temp             3  1 2 3   
+                                              press            3  1 2 3   
+                                              day              2  1 2     
+
+                                         Number of Observations Read        18
+                                         Number of Observations Used        18
+
+
+                                                   The Jenner System            09:34 Wednesday, December 16, 2026    10
+
+                                                   The GLM Procedure
+                                              Dependent Variable: output                       
+
+                                                        Sum of                                 
+                        Source                 DF      Squares  Mean Square   F Value    Pr > F
+                        ---------------  --------  -----------  -----------  --------  --------
+                        Model                   9  122.8194444   13.6466049     25.69    <.0001
+                        Error                   8    4.2500000    0.5312500                    
+                        Corrected Total        17  127.0694444                                 
+
+                                       R-Square  Coeff Var  Root MSE  output Mean
+                                       --------  ---------  --------  -----------
+                                       0.966554   0.820850  0.728869     88.79444
+
+                           Source            DF    Type I SS  Mean Square   F Value    Pr > F
+                           ----------  --------  -----------  -----------  --------  --------
+                           temp               2  99.85444444  49.92722222     93.98    <.0001
+                           press              2   5.50777778   2.75388889      5.18    0.0360
+                           day                1  13.00500000  13.00500000     24.48    0.0011
+                           temp*press         4   4.45222222   1.11305556      2.10    0.1733
+
+                           Source            DF  Type III SS  Mean Square   F Value    Pr > F
+                           ----------  --------  -----------  -----------  --------  --------
+                           temp               2  99.85444444  49.92722222     93.98    <.0001
+                           press              2   5.50777778   2.75388889      5.18    0.0360
+                           day                1  13.00500000  13.00500000     24.48    0.0011
+                           temp*press         4   4.45222222   1.11305556      2.10    0.1733
+

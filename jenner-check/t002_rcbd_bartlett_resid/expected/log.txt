@@ -1,0 +1,42 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          data tensile;
+5          input mix strength;
+6          datalines;
+23         ;
+
+NOTE: The data set WORK.TENSILE has 16 observations and 2 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+24         proc glm data=tensile;
+25         class mix;
+26         model strength=mix;
+27         means mix/hovtest=bartlett;
+28         output out=tensilefit p=yhat r=resid;
+29         proc univariate data=tensilefit plot normal;
+NOTE: PROCEDURE GLM used (Total process time):
+      real time           0.02 seconds
+      cpu time            0.01 seconds
+      
+
+30         var resid;
+31         run;
+NOTE: PROCEDURE UNIVARIATE used (Total process time):
+      real time           0.15 seconds
+      cpu time            0.13 seconds
+      
+
+32         proc plot;
+33         plot resid*yhat;
+34         run;
+NOTE: PROC PLOT produced 1 plot(s) from 16 observations.
+NOTE: PROCEDURE PLOT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+

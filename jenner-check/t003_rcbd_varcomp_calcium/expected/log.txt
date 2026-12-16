@@ -1,0 +1,42 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          data content;
+5          input batch calcium;
+6          datalines;
+31         ;
+
+NOTE: The data set WORK.CONTENT has 24 observations and 2 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+32         proc glm data=content;
+33         class batch;
+34         model calcium= batch;
+35         random batch;
+36         output out=contentfit p=yhat r=resid;
+37         proc varcomp;
+NOTE: PROCEDURE GLM used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+38         class batch;
+39         model calcium=batch;
+40         proc univariate data=contentfit plot normal;
+NOTE: PROCEDURE VARCOMP used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+41         var resid;
+42         run;
+NOTE: PROCEDURE UNIVARIATE used (Total process time):
+      real time           0.19 seconds
+      cpu time            0.17 seconds
+      
+
+43

@@ -1,0 +1,134 @@
+                                                   The Jenner System            09:34 Wednesday, December 16, 2026     1
+
+                                                   The GLM Procedure
+                                                Class Level Information   
+
+                                             Class       Levels  Values   
+                                             --------  --------  ---------
+                                             batch            5  1 2 3 4 5
+
+                                         Number of Observations Read        24
+                                         Number of Observations Used        24
+
+
+                                                   The Jenner System            09:34 Wednesday, December 16, 2026     2
+
+                                                   The GLM Procedure
+                                              Dependent Variable: calcium                      
+
+                                                        Sum of                                 
+                         Source                 DF     Squares  Mean Square   F Value    Pr > F
+                         ---------------  --------  ----------  -----------  --------  --------
+                         Model                   4  0.10181583   0.02545396      5.86    0.0030
+                         Error                  19  0.08248000   0.00434105                    
+                         Corrected Total        23  0.18429583                                 
+
+                                      R-Square  Coeff Var  Root MSE  calcium Mean
+                                      --------  ---------  --------  ------------
+                                      0.552459   0.281051  0.065887      23.44292
+
+                            Source          DF   Type I SS  Mean Square   F Value    Pr > F
+                            --------  --------  ----------  -----------  --------  --------
+                            batch            4  0.10181583   0.02545396      5.86    0.0030
+
+                            Source          DF  Type III SS  Mean Square   F Value    Pr > F
+                            --------  --------  -----------  -----------  --------  --------
+                            batch            4   0.10181583   0.02545396      5.86    0.0030
+
+                                        Source    Type III Expected Mean Square 
+                                        --------  ------------------------------
+                                        batch     Var(Error) + 4.7917 Var(batch)
+
+
+                                                   The Jenner System            09:34 Wednesday, December 16, 2026     3
+
+                                               Variance Components Estimation Procedure
+                                                     Class Level Information
+                                               Class    Levels    Values
+                                               batch         5    1 2 3 4 5
+                                               Number of Observations Read    24
+                                               Number of Observations Used    24
+                                                   Dependent Variable:  calcium
+                                                     MIVQUE(0) SSQ Matrix
+                                Source                batch       Error           y
+                                batch              92.36111    19.16667     0.47138
+                                Error              19.16667    23.00000     0.18430
+                                                     MIVQUE(0) Estimates
+                                               Variance Component         y
+                                               Var(batch)                 0.00416
+                                               Var(Error)                 0.00455
+
+
+                                                   The Jenner System            09:34 Wednesday, December 16, 2026     4
+
+                                                The UNIVARIATE Procedure
+                                                    Variable:  resid
+
+                                                        Moments
+
+                            N                          24    Sum Weights                 24
+                            Mean               -1.036E-15    Sum Observations    -2.487E-14
+                            Std Deviation      0.05988395    Variance            0.00358609
+                            Skewness           0.41006925    Kurtosis            -0.6757575
+                            Uncorrected SS        0.08248    Corrected SS           0.08248
+                            Coeff Variation    -5.7791E15    Std Error Mean      0.01222376
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean     -0.00000     Std Deviation            0.05988
+                                 Median   -0.00000     Variance                 0.00359
+                                 Mode       .          Range                    0.20200
+                                                       Interquartile Range      0.06800
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  -848E-16    Pr > |t|    1.0000
+                                    Sign           M         0    Pr >= |M|   1.0000
+                                    Signed Rank    S      -5.5    Pr >= |S|   0.8790
+
+
+                                                  Tests for Normality
+ 
+                              Test                  --Statistic---    ------p Value------
+
+                              Shapiro-Wilk          W     0.930569    Pr < W       0.1004
+                              Kolmogorov-Smirnov    D     0.148335    Pr > D      >0.1500
+                              Cramer-von Mises      W-Sq  0.076105    Pr > W-Sq    0.2283
+                              Anderson-Darling      A-Sq  0.573997    Pr > A-Sq    0.1263
+
+
+                                                Quantiles (Definition 5)
+ 
+                                              Level              Quantile
+
+                                              100% Max        1.02000E-01
+                                              99%             1.02000E-01
+                                              95%             1.00000E-01
+                                              90%             9.80000E-02
+                                              75% Q3          2.10000E-02
+                                              50% Median     -1.77636E-15
+                                              25% Q1         -4.70000E-02
+                                              10%            -7.20000E-02
+                                              5%             -7.40000E-02
+                                              1%             -1.00000E-01
+                                              0% Min         -1.00000E-01
+
+
+                                                  Extreme Observations
+ 
+                                        -----Lowest-----        ----Highest----
+ 
+                                          Value      Obs         Value      Obs
+
+                                         -0.100       15         0.080       18
+                                         -0.074       20         0.096       21
+                                         -0.072        8         0.098        6
+                                         -0.068        4         0.100       12
+                                         -0.058        5         0.102        3
+

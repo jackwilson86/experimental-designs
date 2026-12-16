@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_rcbd_oil_truck",
+  "source_file": "SAS code/RCBD.sas",
+  "source_blob_sha": "982e34631f3eb31a97f221737fe5a69c39ea2e3b",
+  "source_commit": "41e6560dc1760ab6074bd38327883eb2035500a8",
+  "notes": "RCBD problem 3: oil blocked by truck, LSD comparisons, residual checks. Section of RCBD.sas, unedited."
+}

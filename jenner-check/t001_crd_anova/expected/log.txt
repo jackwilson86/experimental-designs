@@ -1,0 +1,36 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          data strength;
+5          input mix strength;
+6          datalines;
+23         ;
+
+NOTE: The data set WORK.STRENGTH has 16 observations and 2 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+24         proc anova;
+25         class mix;
+26         model strength=mix;
+27         means mix/tukey;
+28         run;
+29         proc anova;
+NOTE: PROCEDURE ANOVA used (Total process time):
+      real time           0.40 seconds
+      cpu time            0.40 seconds
+      
+
+30         class mix;
+31         model strength=mix;
+32         means mix/lsd tukey cldiff;
+33         run;
+34
+NOTE: PROCEDURE ANOVA used (Total process time):
+      real time           0.41 seconds
+      cpu time            0.41 seconds
+      
+

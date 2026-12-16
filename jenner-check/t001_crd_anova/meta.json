@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_crd_anova",
+  "source_file": "SAS code/CRD.sas",
+  "source_blob_sha": "a5bc1f55e46362ef2081d9185e9ac10c67e30c61",
+  "source_commit": "41e6560dc1760ab6074bd38327883eb2035500a8",
+  "notes": "Completely randomised design: PROC ANOVA on 4 mixes with Tukey, LSD and CLDIFF comparisons. Whole file, unedited."
+}

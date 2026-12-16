@@ -1,0 +1,7 @@
+{
+  "bundle": "t006_balanced_glm_designs",
+  "source_file": "SAS code/BIBD.sas",
+  "source_blob_sha": "14f1a4cc8f98f3f8913b0263c2e429eb655d0b01",
+  "source_commit": "41e6560dc1760ab6074bd38327883eb2035500a8",
+  "notes": "BIBD.sas whole file: four GLM models including the nonadditivity (Tukey one-degree) check. Unedited."
+}

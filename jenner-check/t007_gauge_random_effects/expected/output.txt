@@ -1,0 +1,129 @@
+                                                   The Jenner System            09:34 Wednesday, December 16, 2026     1
+
+                                                   The GLM Procedure
+                                                Class Level Information         
+
+                                        Class       Levels  Values              
+                                        --------  --------  --------------------
+                                        part            10  1 2 3 4 5 6 7 8 9 10
+                                        operator         2  1 2                 
+
+                                         Number of Observations Read        60
+                                         Number of Observations Used        60
+
+
+                                                   The Jenner System            09:34 Wednesday, December 16, 2026     2
+
+                                                   The GLM Procedure
+                                              Dependent Variable: measure                      
+
+                                                        Sum of                                 
+                        Source                 DF      Squares  Mean Square   F Value    Pr > F
+                        ---------------  --------  -----------  -----------  --------  --------
+                        Model                  19  104.8500000    5.5184211      3.68    0.0003
+                        Error                  40   60.0000000    1.5000000                    
+                        Corrected Total        59  164.8500000                                 
+
+                                      R-Square  Coeff Var  Root MSE  measure Mean
+                                      --------  ---------  --------  ------------
+                                      0.636033   2.451942  1.224745      49.95000
+
+                         Source               DF    Type I SS  Mean Square   F Value    Pr > F
+                         -------------  --------  -----------  -----------  --------  --------
+                         part                  9  99.01666667  11.00185185      7.33    <.0001
+                         operator              1   0.41666667   0.41666667      0.28    0.6011
+                         part*operator         9   5.41666667   0.60185185      0.40    0.9270
+
+                         Source               DF  Type III SS  Mean Square   F Value    Pr > F
+                         -------------  --------  -----------  -----------  --------  --------
+                         part                  9  99.01666667  11.00185185      7.33    <.0001
+                         operator              1   0.41666667   0.41666667      0.28    0.6011
+                         part*operator         9   5.41666667   0.60185185      0.40    0.9270
+
+                          Source         Type III Expected Mean Square                       
+                          -------------  ----------------------------------------------------
+                          part           Var(Error) + 3 Var(part*operator) + 6 Var(part)     
+                          operator       Var(Error) + 3 Var(part*operator) + 30 Var(operator)
+                          part*operator  Var(Error) + 3 Var(part*operator)                   
+
+                                Tests of Hypotheses for Mixed Model Analysis of Variance         
+                                              Dependent Variable: measure                        
+
+                                 Source          DF  Type III SS  Mean Square   F Value    Pr > F
+                       --------  --------  --------  -----------  -----------  --------  --------
+                                 part             9    99.016667    11.001852     18.28    <.0001
+                                 operator         1     0.416667     0.416667      0.69    0.4269
+                                 Error            9     5.416667     0.601852                    
+
+                                                Error: MS(part*operator)
+
+                             Source                  DF  Type III SS  Mean Square   F Value    Pr > F
+                   --------  ----------------  --------  -----------  -----------  --------  --------
+                             part*operator            9     5.416667     0.601852      0.40    0.9270
+                             Error: MS(Error)        40    60.000000     1.500000                    
+
+
+                                                   The Jenner System            09:34 Wednesday, December 16, 2026     3
+
+                                                   The GLM Procedure
+                                                Class Level Information         
+
+                                        Class       Levels  Values              
+                                        --------  --------  --------------------
+                                        part            10  1 2 3 4 5 6 7 8 9 10
+                                        operator         2  1 2                 
+
+                                         Number of Observations Read        60
+                                         Number of Observations Used        60
+
+
+                                                   The Jenner System            09:34 Wednesday, December 16, 2026     4
+
+                                                   The GLM Procedure
+                                              Dependent Variable: measure                      
+
+                                                        Sum of                                 
+                        Source                 DF      Squares  Mean Square   F Value    Pr > F
+                        ---------------  --------  -----------  -----------  --------  --------
+                        Model                  19  104.8500000    5.5184211      3.68    0.0003
+                        Error                  40   60.0000000    1.5000000                    
+                        Corrected Total        59  164.8500000                                 
+
+                                      R-Square  Coeff Var  Root MSE  measure Mean
+                                      --------  ---------  --------  ------------
+                                      0.636033   2.451942  1.224745      49.95000
+
+                         Source               DF    Type I SS  Mean Square   F Value    Pr > F
+                         -------------  --------  -----------  -----------  --------  --------
+                         part                  9  99.01666667  11.00185185      7.33    <.0001
+                         operator              1   0.41666667   0.41666667      0.28    0.6011
+                         part*operator         9   5.41666667   0.60185185      0.40    0.9270
+
+                         Source               DF  Type III SS  Mean Square   F Value    Pr > F
+                         -------------  --------  -----------  -----------  --------  --------
+                         part                  9  99.01666667  11.00185185      7.33    <.0001
+                         operator              1   0.41666667   0.41666667      0.28    0.6011
+                         part*operator         9   5.41666667   0.60185185      0.40    0.9270
+
+                             Source         Type III Expected Mean Square                  
+                             -------------  -----------------------------------------------
+                             part           Var(Error) + 3 Var(part*operator) + 6 Var(part)
+                             operator       Var(Error) + 3 Var(part*operator) + Q(operator)
+                             part*operator  Var(Error) + 3 Var(part*operator)              
+
+                                Tests of Hypotheses for Mixed Model Analysis of Variance         
+                                              Dependent Variable: measure                        
+
+                                 Source          DF  Type III SS  Mean Square   F Value    Pr > F
+                       --------  --------  --------  -----------  -----------  --------  --------
+                                 part             9    99.016667    11.001852     18.28    <.0001
+                                 operator         1     0.416667     0.416667      0.69    0.4269
+                                 Error            9     5.416667     0.601852                    
+
+                                                Error: MS(part*operator)
+
+                             Source                  DF  Type III SS  Mean Square   F Value    Pr > F
+                   --------  ----------------  --------  -----------  -----------  --------  --------
+                             part*operator            9     5.416667     0.601852      0.40    0.9270
+                             Error: MS(Error)        40    60.000000     1.500000                    
+

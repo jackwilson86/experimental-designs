@@ -1,0 +1,157 @@
+                                                   The Jenner System            09:34 Wednesday, December 16, 2026     1
+
+                                                   The GLM Procedure
+                                                Class Level Information   
+
+                                              Class       Levels  Values  
+                                              --------  --------  --------
+                                              mix              4  1 2 3 4 
+
+                                         Number of Observations Read        16
+                                         Number of Observations Used        16
+
+
+                                                   The Jenner System            09:34 Wednesday, December 16, 2026     2
+
+                                                   The GLM Procedure
+                                             Dependent Variable: strength                      
+
+                                                        Sum of                                 
+                        Source                 DF      Squares  Mean Square   F Value    Pr > F
+                        ---------------  --------  -----------  -----------  --------  --------
+                        Model                   3  489740.1875  163246.7292     12.73    0.0005
+                        Error                  12  153908.2500   12825.6875                    
+                        Corrected Total        15  643648.4375                                 
+
+                                      R-Square  Coeff Var  Root MSE  strength Mean
+                                      --------  ---------  --------  -------------
+                                      0.760881   3.862817  113.2506       2931.813
+
+                            Source          DF    Type I SS  Mean Square   F Value    Pr > F
+                            --------  --------  -----------  -----------  --------  --------
+                            mix              3  489740.1875  163246.7292     12.73    0.0005
+
+                            Source          DF  Type III SS  Mean Square   F Value    Pr > F
+                            --------  --------  -----------  -----------  --------  --------
+                            mix              3  489740.1875  163246.7292     12.73    0.0005
+
+                                                 Means for Effect: mix          
+
+                                       Level           Mean    Std Dev         N
+                                       --------  ----------  ---------  --------
+                                       1         2971.00000  120.55704         4
+                                       2         3156.25000  135.97641         4
+                                       3         2933.75000  108.27242         4
+                                       4         2666.25000   80.97067         4
+
+                                      Bartlett's Test for Homogeneity of Variance
+
+                                      Statistic    Pr > F
+                                      ---------  --------
+                                         0.7116    0.8705
+
+
+                                                   The Jenner System            09:34 Wednesday, December 16, 2026     3
+
+                                                The UNIVARIATE Procedure
+                                                    Variable:  resid
+
+                                                        Moments
+
+                            N                          16    Sum Weights                 16
+                            Mean               1.1369E-13    Sum Observations     1.819E-12
+                            Std Deviation      101.294373    Variance              10260.55
+                            Skewness           -0.0703579    Kurtosis            -0.9180531
+                            Uncorrected SS      153908.25    Corrected SS         153908.25
+                            Coeff Variation    8.90995E16    Std Error Mean      25.3235932
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean       0.0000     Std Deviation          101.29437
+                                 Median    11.3750     Variance                   10261
+                                 Mode     -66.2500     Range                  339.25000
+                                                       Interquartile Range    148.62500
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  4.49E-15    Pr > |t|    1.0000
+                                    Sign           M         0    Pr >= |M|   1.0000
+                                    Signed Rank    S      -0.5    Pr >= |S|   0.9898
+
+
+                                                  Tests for Normality
+ 
+                              Test                  --Statistic---    ------p Value------
+
+                              Shapiro-Wilk          W     0.970457    Pr < W       0.8460
+                              Kolmogorov-Smirnov    D     0.118455    Pr > D      >0.1500
+                              Cramer-von Mises      W-Sq  0.028596    Pr > W-Sq   >0.2500
+                              Anderson-Darling      A-Sq  0.185503    Pr > A-Sq   >0.2500
+
+
+                                                Quantiles (Definition 5)
+ 
+                                                Level          Quantile
+
+                                                100% Max        158.000
+                                                99%             158.000
+                                                95%             158.000
+                                                90%             143.750
+                                                75% Q3           75.000
+                                                50% Median       11.375
+                                                25% Q1          -73.625
+                                                10%            -133.750
+                                                5%             -181.250
+                                                1%             -181.250
+                                                0% Min         -181.250
+
+
+                                                  Extreme Observations
+ 
+                                       ------Lowest-----        -----Highest----
+ 
+                                          Value      Obs          Value      Obs
+
+                                        -181.25        7          51.25       11
+                                        -133.75        9          98.75       16
+                                        -106.00        3         116.25       12
+                                         -81.00        4         143.75        6
+                                         -66.25       15         158.00        1
+
+
+                                                   The Jenner System            09:34 Wednesday, December 16, 2026     4
+
+                              Plot of resid*yhat.  Legend: A = 1 obs, B = 2 obs, etc.                              
+
+ 200 +                                                                                                             
+     |                                                                                                             
+     |                                                                   A                                         
+     |                                                                                                    A        
+     |                                                            A                                                
+ 100 +            A                                                                                                
+     |                                                                                                             
+     |                                                            A                                                
+     |            A                                                                                       A        
+     |                                                                   A                                         
+   0 +                                                                                                    A        
+     |                                                                                                             
+     |                                                            A                                                
+     |            B                                                                                                
+     |                                                                   A                                         
+-100 +                                                                   A                                         
+     |                                                                                                             
+     |                                                            A                                                
+     |                                                                                                             
+     |                                                                                                    A        
+-200 +                                                                                                             
+     ++-----------------+-----------------+-----------------+-----------------+-----------------+-----------------+
+     2600              2700              2800              2900              3000              3100              3200
+                                                           yhat
+
+

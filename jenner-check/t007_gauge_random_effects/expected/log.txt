@@ -1,0 +1,40 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          data capability;
+5          input part operator measure;
+6          datalines;
+67         ;
+
+NOTE: The data set WORK.CAPABILITY has 60 observations and 3 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+68         proc glm;
+69         class part operator;
+70         model measure= part operator part*operator;
+71         random part operator part*operator/test;
+72         run;
+73
+74
+75
+76
+77
+78         proc glm;
+NOTE: PROCEDURE GLM used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+79         class part operator;
+80         model measure=part operator part*operator;
+81         random part part*operator/test;
+82         run;
+NOTE: PROCEDURE GLM used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+

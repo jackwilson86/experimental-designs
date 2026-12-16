@@ -1,0 +1,7 @@
+{
+  "bundle": "t007_gauge_random_effects",
+  "source_file": "SAS code/factorial.sas",
+  "source_blob_sha": "d8d927215b8151da2c2080c152868d2161886caf",
+  "source_commit": "41e6560dc1760ab6074bd38327883eb2035500a8",
+  "notes": "Gauge capability study: GLM with RANDOM / TEST for part, operator and interaction. Whole file, unedited."
+}

@@ -1,0 +1,41 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          data engine;
+5          input oil truck fuel;
+6          datalines;
+22         ;
+
+NOTE: The data set WORK.ENGINE has 15 observations and 3 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+23         proc glm;
+24         class oil truck;
+25         model fuel= oil truck;
+26         means oil/lsd cldiff;
+27         output out=enginefit p=yhat r=resid;
+28         proc univariate data=enginefit plot normal;
+NOTE: PROCEDURE GLM used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+29         var resid;
+30         proc plot;
+NOTE: PROCEDURE UNIVARIATE used (Total process time):
+      real time           0.15 seconds
+      cpu time            0.13 seconds
+      
+
+31         plot resid*yhat;
+32         run;
+NOTE: PROC PLOT produced 1 plot(s) from 15 observations.
+NOTE: PROCEDURE PLOT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+

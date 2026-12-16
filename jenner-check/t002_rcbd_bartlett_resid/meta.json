@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_rcbd_bartlett_resid",
+  "source_file": "SAS code/RCBD.sas",
+  "source_blob_sha": "982e34631f3eb31a97f221737fe5a69c39ea2e3b",
+  "source_commit": "41e6560dc1760ab6074bd38327883eb2035500a8",
+  "notes": "RCBD problem 1: PROC GLM with Bartlett test, residual output, PROC UNIVARIATE and PROC PLOT. Section of RCBD.sas, unedited."
+}

@@ -1,0 +1,37 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          data a;
+5          input batch day ingredient $ time;
+6          datalines;
+32         ;
+
+NOTE: The data set WORK.A has 25 observations and 4 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+33         proc glm data=a;
+34         class batch day ingredient;
+35         model time=batch day ingredient;
+36         random batch ingredient;
+37
+38         proc varcomp method=type1 data=a;
+NOTE: PROCEDURE GLM used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.00 seconds
+      
+
+39         class batch day ingredient;
+40         model time= day batch ingredient/fixed =1;
+41         run;
+NOTE: PROCEDURE VARCOMP used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+42
+43
+44

@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_latin_square",
+  "source_file": "SAS code/Latin Square.sas",
+  "source_blob_sha": "e6072ebdcda071598830230ece5658dd79599470",
+  "source_commit": "41e6560dc1760ab6074bd38327883eb2035500a8",
+  "notes": "Latin square: GLM with random batch/ingredient and PROC VARCOMP TYPE1. Whole file, unedited."
+}

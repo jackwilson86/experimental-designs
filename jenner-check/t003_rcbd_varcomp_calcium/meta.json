@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_rcbd_varcomp_calcium",
+  "source_file": "SAS code/RCBD.sas",
+  "source_blob_sha": "982e34631f3eb31a97f221737fe5a69c39ea2e3b",
+  "source_commit": "41e6560dc1760ab6074bd38327883eb2035500a8",
+  "notes": "RCBD problem 2: random batch effect in GLM plus PROC VARCOMP on calcium content. Section of RCBD.sas, unedited."
+}
